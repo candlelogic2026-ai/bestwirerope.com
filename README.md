@@ -1,6 +1,6 @@
 # BestWireRope.com
 
-Website for VARADHA INDUSTRIAL PRODUCTS AND SUPPLIES.
+Website for varadha wire ropes and webbing slings
 
 Phone/WhatsApp: +91 9696968631
 Email: ips16418@gmail.com
